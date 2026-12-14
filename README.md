@@ -4,12 +4,6 @@ ServiceTrident is a free, open source platform for service monitoring and incide
 
 > **Alpha:** ServiceTrident is under active development. Expect changing features and occasional bugs. Evaluate it before relying on it for critical operations.
 
-## Why I built this
-
-After years of working with enterprise platforms, I wanted to make the useful parts available in a smaller, more approachable tool. Understanding what a service depends on, who owns it, what is broken, and what happened last time should be within reach of a team without a large platform budget.
-
-ServiceTrident brings that experience together in something teams can host themselves, inspect, and adapt. The code was generated and refined with AI assistance, including ChatGPT and Codex.
-
 ## What it brings together
 
 - **Monitoring:** Website and API health checks, service dependencies, and component visibility.
